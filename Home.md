@@ -7,7 +7,7 @@ Saidi kujundus töötab hästi mobiilsel seadmel - koos teema installimisega muu
 
 RSS viide - Tõmbasime ja aktiveerisime RSS plugina
 
-Kommentaare postitustele - 
+Kommentaare postitustele -  
 
 HTTPS - aktiveerisime veebimajutuse veebilehelt
 
@@ -17,7 +17,9 @@ Favicon - Customizing paneeli alt oli võimalik lisada väga lihtsalt site icon.
 
 Galerii - Veebilehel on olemas galerii, mis sisaldab erinevaid pilte.
 
+XML sitemap - Sitemapi loomiseks kasutasime Google XML Sitemap pluginat.Tõmbasime ja aktiveerisime Xml Sitemap plugina.
 
+Google Analytics - Tõmbasime Google Analytics plugina ja siis tuli kõigest aktiveerida plugin, sisse logida analytics.google.com lehel. Seal täita lahtrid ära ja siis lõpuks sai koodirea kätte. Sisse logides avaneb kergesti mõistetav ülevaade oma lehe külastajatest. Kus on üsna palju andmeid näiteks mis browserit kasutaja kasutab jne.
 
 
 
