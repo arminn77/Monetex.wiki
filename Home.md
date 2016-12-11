@@ -9,9 +9,11 @@ RSS viide - Tõmbasime ja aktiveerisime RSS plugina
 
 Kommentaare postitustele - 
 
-HTTPS - 
+HTTPS - aktiveerisime veebimajutuse veebilehelt
 
 Näidis sisu - Teemaga tuli kaasa võimalus tõmmata erinevaid demo sisusid, valisime ühe välja ja aktiveerisime selle ja tegime sisumuudatusi.
+
+Favicon - Customizing paneeli alt oli võimalik lisada väga lihtsalt site icon.
 
 Galerii - Veebilehel on olemas galerii, mis sisaldab erinevaid pilte.
 
