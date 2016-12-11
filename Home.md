@@ -7,7 +7,7 @@ Saidi kujundus töötab hästi mobiilsel seadmel - koos teema installimisega muu
 
 RSS viide - Tõmbasime ja aktiveerisime RSS plugina
 
-Kommentaare postitustele -  
+Kommentaare postitustele - Võttes edit page, siis sealt screen options alt märkisin ära discussion ja comments.
 
 HTTPS - aktiveerisime veebimajutuse veebilehelt
 
@@ -20,6 +20,8 @@ Galerii - Veebilehel on olemas galerii, mis sisaldab erinevaid pilte.
 XML sitemap - Sitemapi loomiseks kasutasime Google XML Sitemap pluginat.Tõmbasime ja aktiveerisime Xml Sitemap plugina.
 
 Google Analytics - Tõmbasime Google Analytics plugina ja siis tuli kõigest aktiveerida plugin, sisse logida analytics.google.com lehel. Seal täita lahtrid ära ja siis lõpuks sai koodirea kätte. Sisse logides avaneb kergesti mõistetav ülevaade oma lehe külastajatest. Kus on üsna palju andmeid näiteks mis browserit kasutaja kasutab jne.
+
+Not Found 404 ja Site Down 500 - Tänu heale theme valikule tuli automaatselt Not found 404 ja site down 500 koheselt kaasa.
 
 
 
